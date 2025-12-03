@@ -2,7 +2,7 @@
   "pc": [
     {
       "id": "cl03iq",
-      "nombre": "PRONÓSTICOS BAHÍA DE IQUIQUE",
+      "nombre": "IQUIQUE",
       "mapa_pronostico": "https://marejadas.uv.cl/images/SAM/dominios/CL03IQG.gif",
       "mosaico_pronostico": "https://marejadas.uv.cl/images/SAM/mosaicos/CL03IQMO.png",
       "sectores": [
@@ -84,7 +84,7 @@
     },
     {
       "id": "cl04to",
-      "nombre": "PRONÓSTICO TOCOPILLA",
+      "nombre": "TOCOPILLA",
       "mapa_pronostico": "https://marejadas.uv.cl/images/SAM/dominios/CL04TOG.gif",
       "mosaico_pronostico": "https://marejadas.uv.cl/images/SAM/mosaicos/CL04TOMO.png",
       "markers": [
@@ -152,7 +152,7 @@
     },
     {
       "id": "cl06mj",
-      "nombre": "PRONÓSTICO BAHÍA DE MEJILLONES",
+      "nombre": "MEJILLONES",
       "mapa_pronostico": "https://marejadas.uv.cl/images/SAM/dominios/CL06MJG.gif",
       "mosaico_pronostico": "https://marejadas.uv.cl/images/SAM/mosaicos/CL06MJMO.png",
       "markers": [
@@ -268,7 +268,7 @@
     },
     {
       "id": "cl06an",
-      "nombre": "PRONÓSTICO DE ANTOFAGASTA",
+      "nombre": "ANTOFAGASTA",
       "mapa_pronostico": "https://marejadas.uv.cl/images/SAM/dominios/CL06ANG.gif",
       "mosaico_pronostico": "https://marejadas.uv.cl/images/SAM/mosaicos/CL06ANMO.png",
       "markers": [
@@ -530,7 +530,7 @@
     },
     {
       "id": "cl12co",
-      "nombre": "PRONÓSTICO BAHÍA DE COQUIMBO",
+      "nombre": "COQUIMBO",
       "mapa_pronostico": "https://marejadas.uv.cl/images/SAM/dominios/CL12COG.gif",
       "mosaico_pronostico": "https://marejadas.uv.cl/images/SAM/mosaicos/CL12COMO.png",
       "markers": [
@@ -870,7 +870,7 @@
     },
     {
       "id": "cl46rn",
-      "nombre": "PRONÓSTICO DE RAPA NUI",
+      "nombre": "RAPA NUI",
       "mapa_pronostico": "https://marejadas.uv.cl/images/SAM/dominios/CL46RNG.gif",
       "mosaico_pronostico": "https://marejadas.uv.cl/images/SAM/mosaicos/CL46RNMO.png",
       "markers": [
@@ -1027,7 +1027,7 @@
     },
     {
       "id": "cl15qt",
-      "nombre": "PRONÓSTICO BAHÍA DE QUINTERO",
+      "nombre": "QUINTERO",
       "mapa_pronostico": "https://marejadas.uv.cl/images/SAM/dominios/CL15QTG.gif",
       "mosaico_pronostico": "https://marejadas.uv.cl/images/SAM/mosaicos/CL15QTMO.png",
       "markers": [
@@ -1218,7 +1218,7 @@
     },
     {
       "id": "cl15cc",
-      "nombre": "BAHÍA DE CONCÓN",
+      "nombre": "CONCÓN",
       "mapa_pronostico": "https://marejadas.uv.cl/images/SAM/dominios/CL15CCG.gif",
       "mosaico_pronostico": "https://marejadas.uv.cl/images/SAM/mosaicos/CL15CCMO.png",
       "sectores": [
@@ -1274,7 +1274,7 @@
     },
     {
       "id": "cl15sa",
-      "nombre": "PRONÓSTICO DE SAN ANTONIO",
+      "nombre": "SAN ANTONIO",
       "mapa_pronostico": "https://marejadas.uv.cl/images/SAM/dominios/CL15SAG.gif",
       "mosaico_pronostico": "https://marejadas.uv.cl/images/SAM/mosaicos/CL15SAMO.png",
       "markers": [],
@@ -1331,7 +1331,7 @@
     },
     {
       "id": "cl19ta",
-      "nombre": "PRONÓSTICO DE TALCAHUANO",
+      "nombre": "TALCAHUANO",
       "mapa_pronostico": "https://marejadas.uv.cl/images/SAM/dominios/CL19TAG.gif",
       "mosaico_pronostico": "https://marejadas.uv.cl/images/SAM/mosaicos/CL19TAMO.png",
       "markers": [
