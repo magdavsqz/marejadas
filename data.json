@@ -530,7 +530,7 @@
     },
     {
       "id": "cl12co",
-      "nombre": "COQUIMBO",
+      "nombre": "COQUIMBO / LA SERENA",
       "mapa_pronostico": "https://marejadas.uv.cl/images/SAM/dominios/CL12COG.gif",
       "mosaico_pronostico": "https://marejadas.uv.cl/images/SAM/mosaicos/CL12COMO.png",
       "markers": [
@@ -1027,7 +1027,7 @@
     },
     {
       "id": "cl15qt",
-      "nombre": "QUINTERO",
+      "nombre": "QUINTERO / PUCHUNCAVI",
       "mapa_pronostico": "https://marejadas.uv.cl/images/SAM/dominios/CL15QTG.gif",
       "mosaico_pronostico": "https://marejadas.uv.cl/images/SAM/mosaicos/CL15QTMO.png",
       "markers": [
@@ -1269,6 +1269,82 @@
             "lat": -32.94343668436882,
             "alt": 0.0
           }
+        }
+      ]
+    },
+        {
+      "id": "cl15va",
+      "nombre": "VALPARAÍSO / VIÑA DEL MAR",
+      "mapa_pronostico": "http://marejadas.uv.cl/images/SAM/dominios/CL15VAG.gif",
+      "mosaico_pronostico": "http://marejadas.uv.cl/images/SAM/mosaicos/CL15VAMO.png",
+      "sectores": [
+        {
+          "id": "CL15VAS01",
+          "nombre": "Playa Cochoa",
+          "datos": {
+            "categoria": "http://marejadas.uv.cl/images/SAM/categorias/CL15VAS01C.png",
+            "altura": "http://marejadas.uv.cl/images/SAM/alturas/CL15VAS01H.png",
+            "periodo": "http://marejadas.uv.cl/images/SAM/periodos/CL15VAS01T.png",
+            "direccion": "http://marejadas.uv.cl/images/SAM/direcciones/CL15VAS01D.png",
+            "marea": "http://marejadas.uv.cl/images/SAM/mareas/CL15VAM.png",
+            "sobrepaso":"http://marejadas.uv.cl/images/SAM/sobrepasos/CL15VAS01S.png"
+          },
+          "coordenadas": {
+            "lng": -71.54869,
+            "lat": -32.95551,
+            "alt": 0.0
+          }
+        },
+        {
+          "id": "CL15VAS02",
+          "nombre": "Montemar",
+          "datos": {
+            "categoria": "http://marejadas.uv.cl/images/SAM/categorias/CL15VAS02C.png",
+            "altura": "http://marejadas.uv.cl/images/SAM/alturas/CL15VAS02H.png",
+            "periodo": "http://marejadas.uv.cl/images/SAM/periodos/CL15VAS02T.png",
+            "direccion": "http://marejadas.uv.cl/images/SAM/direcciones/CL15VAS02D.png",
+            "marea": "http://marejadas.uv.cl/images/SAM/mareas/CL15VAM.png",
+            "sobrepaso":"http://marejadas.uv.cl/images/SAM/sobrepasos/CL15VAS02S.png"
+          },
+          "coordenadas": {
+            "lng": -71.48333,
+            "lat": -32.96667,
+            "alt": 0.0
+          }
+        },
+        {
+         "id": "CL15VAS03",
+          "nombre": "Playa El Encanto",
+          "datos": {
+            "categoria": "http://marejadas.uv.cl/images/SAM/categorias/CL15VAS03C.png",
+            "altura": "http://marejadas.uv.cl/images/SAM/alturas/CL15VAS03H.png",
+            "periodo": "http://marejadas.uv.cl/images/SAM/periodos/CL15VAS03T.png",
+            "direccion": "http://marejadas.uv.cl/images/SAM/direcciones/CL15VAS03D.png",
+            "marea": "http://marejadas.uv.cl/images/SAM/mareas/CL15VAM.png",
+            "sobrepaso":"http://marejadas.uv.cl/images/SAM/sobrepasos/CL15VAS03S.png"
+          },
+          "coordenadas": {
+            "lng": -71.54796,
+            "lat": -32.96086,
+            "alt": 0.0
+          }  
+        },
+        {
+          "id": "CL15VAS04",
+          "nombre": "Playa Reñaca - Norte",
+          "datos": {
+            "categoria": "http://marejadas.uv.cl/images/SAM/categorias/CL15VAS04C.png",
+            "altura": "http://marejadas.uv.cl/images/SAM/alturas/CL15VAS04H.png",
+            "periodo": "http://marejadas.uv.cl/images/SAM/periodos/CL15VAS04T.png",
+            "direccion": "http://marejadas.uv.cl/images/SAM/direcciones/CL15VAS04D.png",
+            "marea": "http://marejadas.uv.cl/images/SAM/mareas/CL15VAM.png",
+            "sobrepaso":"http://marejadas.uv.cl/images/SAM/sobrepasos/CL15VAS04S.png"
+          },
+          "coordenadas": {
+            "lng": -71.54630,
+            "lat": -32.96849,
+            "alt": 0.0
+          }      
         }
       ]
     },
